@@ -1,51 +1,9 @@
 {
- "number": 20,
+ "number": 21,
  "steps": [
   [
-   "shot",
-   "pro06"
-  ],
-  [
-   "open",
-   "/ui/admin/repositories"
-  ],
-  [
-   "wait",
-   3300
-  ],
-  [
-   "move",
-   1303,
-   108
-  ],
-  [
-   "wait",
-   550
-  ],
-  [
-   "contains",
-   "Access multiple repositories"
-  ],
-  [
-   "wait",
-   700
-  ],
-  [
    "text",
-   "Maven"
-  ],
-  [
-   "wait",
-   950
-  ],
-  [
-   "click",
-   357,
-   395
-  ],
-  [
-   "type",
-   "myapp-all"
+   "maven-central"
   ]
  ]
 }
