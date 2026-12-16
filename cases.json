@@ -1,1 +1,22 @@
-{"number":0,"steps":[]}
+{
+ "number": 1,
+ "steps": [
+  [
+   "fill",
+   "input[name=username]",
+   "admin"
+  ],
+  [
+   "secret",
+   "INITIAL"
+  ],
+  [
+   "text",
+   "Login"
+  ],
+  [
+   "wait",
+   2100
+  ]
+ ]
+}
