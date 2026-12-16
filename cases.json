@@ -1,33 +1,38 @@
 {
- "number": 6,
+ "number": 7,
  "steps": [
   [
-   "move",
-   1303,
-   108
+   "click",
+   358,
+   395
   ],
   [
-   "wait",
-   400
-  ],
-  [
-   "contains",
-   "Upload and resolve"
-  ],
-  [
-   "wait",
-   700
+   "type",
+   "myapp-local"
   ],
   [
    "text",
-   "Generic"
+   "Create Local Repository"
   ],
   [
    "wait",
-   750
+   4500
   ],
   [
-   "repos"
+   "shot",
+   "task04"
+  ],
+  [
+   "basic",
+   "first"
+  ],
+  [
+   "open",
+   "/ui/repos/tree/General/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz"
+  ],
+  [
+   "wait",
+   4800
   ]
  ]
 }
