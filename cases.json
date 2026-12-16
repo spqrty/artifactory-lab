@@ -1,37 +1,25 @@
 {
- "number": 3,
+ "number": 4,
  "steps": [
   [
-   "text",
-   "Skip"
-  ],
-  [
-   "wait",
-   600
+   "shot",
+   "task03"
   ],
   [
    "text",
-   "Skip"
+   "Create a Repository"
   ],
   [
    "wait",
-   650
+   1100
   ],
   [
    "text",
-   "Skip"
+   "Generic"
   ],
   [
    "wait",
-   650
-  ],
-  [
-   "text",
-   "Finish"
-  ],
-  [
-   "wait",
-   1200
+   750
   ],
   [
    "repos"
