@@ -1,32 +1,19 @@
 {
- "number": 13,
+ "number": 14,
  "steps": [
   [
    "click",
-   455,
-   238
+   402,
+   218
   ],
   [
    "type",
-   "developer"
+   "myapp-dev"
   ],
   [
    "click",
-   762,
-   243
-  ],
-  [
-   "type",
-   "dev@example.com"
-  ],
-  [
-   "secret",
-   "DEV"
-  ],
-  [
-   "secret",
-   "DEV",
-   1
+   427,
+   457
   ],
   [
    "wait",
@@ -34,24 +21,7 @@
   ],
   [
    "text",
-   "Save"
-  ],
-  [
-   "wait",
-   1500
-  ],
-  [
-   "click",
-   90,
-   483
-  ],
-  [
-   "wait",
-   850
-  ],
-  [
-   "contains",
-   "New Permission"
+   "myapp-local"
   ]
  ]
 }
