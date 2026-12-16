@@ -1,0 +1,51 @@
+name: publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+
+      - name: Подготовить приложение
+        run: |
+          mkdir myapp
+          echo "print('hello from CI')" > myapp/main.py
+          echo "$GITHUB_RUN_NUMBER" > myapp/VERSION
+
+      - name: Упаковать и проверить архив
+        run: |
+          tar -czf "myapp-$GITHUB_RUN_NUMBER.tar.gz" -C myapp .
+          tar -tzf "myapp-$GITHUB_RUN_NUMBER.tar.gz"
+          test "$(tar -xOzf "myapp-$GITHUB_RUN_NUMBER.tar.gz" ./VERSION)" = "$GITHUB_RUN_NUMBER"
+
+      - name: Опубликовать в Artifactory
+        env:
+          ART_URL: ${{ secrets.ART_URL }}
+          ART_USER: ${{ secrets.ART_USER }}
+          ART_PASSWORD: ${{ secrets.ART_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$ART_URL$ART_USER$ART_PASSWORD" ]]; then
+            echo "::notice::Внешний стенд не настроен. Проверена только сборка архива."
+            exit 0
+          fi
+          : "${ART_URL:?Задайте ART_URL}" "${ART_USER:?Задайте ART_USER}" "${ART_PASSWORD:?Задайте ART_PASSWORD}"
+          archive="myapp-$GITHUB_RUN_NUMBER.tar.gz"
+          sha=$(sha256sum "$archive" | cut -d' ' -f1)
+          code=$(curl -sS -o /dev/null -w '%{http_code}' \
+            -u "$ART_USER:$ART_PASSWORD" -H "X-Checksum-Sha256: $sha" \
+            -T "$archive" "${ART_URL%/}/myapp-local/myapp/$GITHUB_RUN_NUMBER/$archive")
+          if [[ "$code" != 201 ]]; then
+            echo "Ошибка публикации. HTTP $code" >&2
+            exit 1
+          fi
+          echo "Опубликован $archive. HTTP $code"
