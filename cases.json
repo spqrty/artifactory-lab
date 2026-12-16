@@ -1,35 +1,57 @@
 {
- "number": 12,
+ "number": 13,
  "steps": [
   [
    "click",
-   893,
-   197
+   455,
+   238
   ],
   [
-   "wait",
-   600
+   "type",
+   "developer"
   ],
   [
    "click",
-   117,
-   317
+   762,
+   243
+  ],
+  [
+   "type",
+   "dev@example.com"
+  ],
+  [
+   "secret",
+   "DEV"
+  ],
+  [
+   "secret",
+   "DEV",
+   1
   ],
   [
    "wait",
-   500
+   750
   ],
   [
    "text",
-   "Users"
+   "Save"
   ],
   [
    "wait",
-   1200
+   1500
+  ],
+  [
+   "click",
+   90,
+   483
+  ],
+  [
+   "wait",
+   850
   ],
   [
    "contains",
-   "New User"
+   "New Permission"
   ]
  ]
 }
