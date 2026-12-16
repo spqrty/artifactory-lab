@@ -1,0 +1,10 @@
+*.tar.gz
+*.pyc
+__pycache__/
+.env
+.netrc
+*.key
+.DS_Store
+pro03-deploy/deploy/
+task09-download/
+keys/
