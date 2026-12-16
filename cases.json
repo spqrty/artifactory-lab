@@ -1,27 +1,44 @@
 {
- "number": 14,
+ "number": 15,
  "steps": [
   [
    "click",
-   402,
-   218
-  ],
-  [
-   "type",
-   "myapp-dev"
-  ],
-  [
-   "click",
-   427,
-   457
+   1080,
+   535
   ],
   [
    "wait",
-   750
+   500
+  ],
+  [
+   "click",
+   1387,
+   908
+  ],
+  [
+   "wait",
+   700
+  ],
+  [
+   "click",
+   695,
+   292
+  ],
+  [
+   "wait",
+   600
+  ],
+  [
+   "contains",
+   "Add Users"
+  ],
+  [
+   "wait",
+   600
   ],
   [
    "text",
-   "myapp-local"
+   "developer"
   ]
  ]
 }
