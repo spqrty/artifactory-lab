@@ -1,0 +1,20 @@
+Запуск без ART_PASSWORD
+pro02-publish/publish.sh: line 6: ART_PASSWORD: Задайте переменную ART_PASSWORD
+Код выхода 1
+Запуск с ART_PASSWORD
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz (HTTP 201)
+SHA-256 совпадает: f0cf5cf2ab22c758c6d240e064f1ce8b5848db6408ce4534f66d572fd85d41b4
+curl -n
+[ {
+  "key" : "example-repo-local",
+  "description" : "Example artifactory repository",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/example-repo-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://localhost:8081/artifactory/myapp-local",
+  "packageType" : "Generic"
+} ]

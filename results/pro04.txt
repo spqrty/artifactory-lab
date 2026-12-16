@@ -1,0 +1,4 @@
+developer PUT test.txt      HTTP 201
+developer GET test.txt      HTTP 200
+developer DELETE test.txt   HTTP 403
+admin DELETE developer-test HTTP 204

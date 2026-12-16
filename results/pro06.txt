@@ -1,0 +1,10 @@
+GET 1   HTTP 200   384581 bytes   0.302784 s
+GET 2   HTTP 200   384581 bytes   0.008402 s
+No errors detected in compressed data of /tmp/tmp.QVFxiZt058/1.jar.
+8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3  -
+{
+  "repo": "maven-central-cache",
+  "path": "/junit/junit/4.13.2/junit-4.13.2.jar",
+  "size": "384581",
+  "sha256": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+}

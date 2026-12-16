@@ -1,0 +1,3 @@
+dev   SHA-256: f0cf5cf2ab22c758c6d240e064f1ce8b5848db6408ce4534f66d572fd85d41b4
+prod  SHA-256: f0cf5cf2ab22c758c6d240e064f1ce8b5848db6408ce4534f66d572fd85d41b4
+Версия 1.2.0 перенесена без пересборки

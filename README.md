@@ -1,12 +1,19 @@
 # JFrog Artifactory
 
-[Условия заданий](https://github.com/vladoky/artifactory-lab-students)
+[Условия лабораторной работы](https://github.com/vladoky/artifactory-lab-students)
 
 Приложение состоит из Python-скрипта и файла `VERSION`. В Artifactory каждая версия лежит в своём каталоге. При загрузке, скачивании и переносе между репозиториями проверяется SHA-256.
 
+| Часть | Что проверено |
+| --- | --- |
+| [ДЗ 1 · task01–task15](HW1.md) | Запуск стенда, публикация двух версий, сверка SHA-256, отказ при неверной сумме и поиск по AQL |
+| [ДЗ 2 · pro01–pro10](HW2.md) | Очистка версий, деплой, права доступа, кэш Maven, перенос в prod, пайплайн и GitHub Actions |
+
+[Запуск на Artifactory OSS 7.161.26](https://github.com/spqrty/artifactory-lab/actions/runs/49775370627) · [Сборка в GitHub Actions](https://github.com/spqrty/artifactory-lab/actions/runs/49775101677) · [Логи и скриншоты](results)
+
 ## Запуск
 
-Нужны Docker Compose v2, Bash, curl, jq, tar, shasum, unzip и OpenSSL. Для обновления отчётов нужен Python 3.9 или новее. Команды выполняются из корня проекта в Bash. Для первого запуска выделите порты 8081 и 8082. На Mac с Apple Silicon контейнер Artifactory работает в режиме amd64.
+Нужны Docker Compose v2, Bash, curl, jq, tar, shasum, unzip и OpenSSL. Команды выполняются из корня проекта в Bash. Порты 8081 и 8082 должны быть свободны. Для повторения используйте отдельную копию проекта, поскольку команды обновляют файлы в `results/`. На Mac с Apple Silicon контейнер Artifactory работает в режиме amd64.
 
 ```bash
 ./stand.sh
@@ -20,7 +27,7 @@ export ART_PASSWORD
 ./basic.sh first
 ```
 
-В разделе Artifacts откройте файл версии 1.0.0 и вкладку Checksums. Затем выполните два этапа. После первого можно увидеть в дереве обе версии до создания тестовой папки `1.0.1-checked`.
+В разделе Artifacts откройте файл версии 1.0.0 и вкладку Checksums. Затем выполните два этапа. После первого в дереве видны обе версии. Следующий этап создаёт тестовую папку `1.0.1-checked`.
 
 ```bash
 ./basic.sh release
@@ -35,7 +42,7 @@ export ART_PASSWORD
 ./pro.sh 01 02 03
 ```
 
-В Administration → User Management создайте пользователя `developer` и разрешение `myapp-dev`. В нём выберите только `myapp-local` и выдайте пользователю Read и Deploy/Cache. Оставьте Delete/Overwrite выключенным.
+В Administration → User Management создайте пользователя `developer` и разрешение `myapp-dev`. В нём выберите только `myapp-local` и выдайте пользователю Read и Deploy/Cache. Оставьте Delete/Overwrite выключенным. При выборе Deploy/Cache интерфейс может включить Annotate автоматически.
 
 ```bash
 read -rsp 'Пароль developer: ' DEV_PASSWORD && echo
@@ -60,8 +67,6 @@ docker compose down
 ```
 
 Для отдельного запуска `publish.sh` аргумент должен совпадать с `pro02-publish/myapp/VERSION`. Скрипт деплоя выбирает последнюю версию по числам, например 1.0.10 идёт после 1.0.9.
-
-
 
 ## GitHub Actions
 

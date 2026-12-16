@@ -1,0 +1,68 @@
+items.find({"repo": "myapp-local", "name": {"$match": "myapp*"}})
+HTTP 200
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 213,
+  "created" : "2026-12-16T10:34:49.467Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-16T10:34:49.467Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-16T10:34:49.508Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 217,
+  "created" : "2026-12-16T10:35:33.239Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-16T10:35:33.239Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-16T10:35:33.243Z"
+},{
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.1-checked",
+  "name" : "myapp-1.0.1.tar.gz",
+  "type" : "file",
+  "size" : 217,
+  "created" : "2026-12-16T10:35:39.071Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-16T10:35:39.071Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-16T10:35:39.075Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 3,
+  "total" : 3
+}
+}
+
+items.find({"repo": "myapp-local", "path": {"$match": "myapp/1.0.0*"}})
+HTTP 200
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 213,
+  "created" : "2026-12-16T10:34:49.467Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-16T10:34:49.467Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-16T10:34:49.508Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 1,
+  "total" : 1
+}
+}
+

@@ -1,0 +1,17 @@
+Опубликовано: myapp-local/myapp/1.0.2/myapp-1.0.2.tar.gz (HTTP 201)
+SHA-256 совпадает: af84ccb5aea1dd08ec7e85b415efa254a092437fc1a25ef8830e2bb990d17238
+Опубликовано: myapp-local/myapp/1.0.3/myapp-1.0.3.tar.gz (HTTP 201)
+SHA-256 совпадает: c02b470cdc6dda19d2c9a5d8fad07eff54ae0bcf589dd08b0dc6e02b840ee270
+Опубликовано: myapp-local/myapp/1.0.4/myapp-1.0.4.tar.gz (HTTP 201)
+SHA-256 совпадает: b64adbf2db091e87fd6b1652457b3490a67bf73fcf244ade264dcf5249124344
+Найдено версий: 5, оставляем последние 2
+Удалено: 1.0.0
+Удалено: 1.0.1
+Удалено: 1.0.2
+Остались версии:
+1.0.3
+1.0.4
+[
+  "/1.0.3",
+  "/1.0.4"
+]
