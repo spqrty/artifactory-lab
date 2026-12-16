@@ -1,34 +1,51 @@
 {
- "number": 19,
+ "number": 20,
  "steps": [
   [
-   "click",
-   377,
-   393
-  ],
-  [
-   "type",
-   "maven-central"
-  ],
-  [
-   "text",
-   "Create Remote Repository"
-  ],
-  [
-   "wait",
-   2800
-  ],
-  [
-   "pro",
-   "06"
+   "shot",
+   "pro06"
   ],
   [
    "open",
-   "/ui/repos/tree/General/maven-central-cache/junit/junit/4.13.2/junit-4.13.2.jar"
+   "/ui/admin/repositories"
   ],
   [
    "wait",
-   4700
+   3300
+  ],
+  [
+   "move",
+   1303,
+   108
+  ],
+  [
+   "wait",
+   550
+  ],
+  [
+   "contains",
+   "Access multiple repositories"
+  ],
+  [
+   "wait",
+   700
+  ],
+  [
+   "text",
+   "Maven"
+  ],
+  [
+   "wait",
+   950
+  ],
+  [
+   "click",
+   357,
+   395
+  ],
+  [
+   "type",
+   "myapp-all"
   ]
  ]
 }
