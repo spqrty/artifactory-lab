@@ -1,17 +1,18 @@
 {
- "number": 4,
+ "number": 5,
  "steps": [
   [
-   "shot",
-   "task03"
+   "click",
+   1303,
+   107
   ],
   [
-   "text",
-   "Create a Repository"
+   "contains",
+   "Local Repository"
   ],
   [
    "wait",
-   1100
+   800
   ],
   [
    "text",
@@ -19,7 +20,7 @@
   ],
   [
    "wait",
-   750
+   500
   ],
   [
    "repos"
