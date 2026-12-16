@@ -1,42 +1,31 @@
 {
- "number": 10,
+ "number": 11,
  "steps": [
   [
-   "pro",
-   "01",
-   "02"
+   "click",
+   388,
+   33
   ],
   [
    "wait",
-   4500
+   1300
   ],
   [
-   "pro",
-   "03"
-  ],
-  [
-   "text",
-   "Administration"
+   "click",
+   108,
+   318
   ],
   [
    "wait",
-   850
+   500
   ],
   [
-   "text",
-   "User Management"
-  ],
-  [
-   "wait",
-   450
-  ],
-  [
-   "text",
+   "contains",
    "Users"
   ],
   [
    "wait",
-   900
+   1000
   ],
   [
    "contains",
