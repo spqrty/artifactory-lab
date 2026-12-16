@@ -1,0 +1,5 @@
+name: Локальная проверка
+description: Поэтапная проверка форм и команд лабораторной
+runs:
+  using: node24
+  main: index.js

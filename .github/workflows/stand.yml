@@ -1,0 +1,34 @@
+name: Проверка Artifactory OSS
+on:
+  push:
+    branches: [stand]
+    paths:
+      - '.github/workflows/stand.yml'
+      - 'ui-test/**'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Запуск Artifactory и PostgreSQL
+        run: |
+          ./stand.sh &
+          server=$!
+          npm install --prefix ui-test --no-audit --no-fund --ignore-scripts playwright-core@1.55.0 @actions/artifact@2.3.2
+          wait "$server"
+      - name: Проверка интерфейса и скриптов
+        uses: ./ui-test
+      - name: Завершение работы
+        if: always()
+        run: docker compose down -v
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: results
+          path: results/
+          retention-days: 2
