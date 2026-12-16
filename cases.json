@@ -1,33 +1,48 @@
 {
- "number": 17,
+ "number": 18,
  "steps": [
   [
    "click",
-   720,
-   428
+   1320,
+   873
   ],
   [
    "wait",
-   500
+   3000
   ],
   [
-   "click",
-   1023,
-   723
+   "pro",
+   "04",
+   "05"
+  ],
+  [
+   "open",
+   "/ui/admin/repositories"
   ],
   [
    "wait",
-   600
+   3500
   ],
   [
-   "click",
-   607,
-   455
+   "move",
+   1303,
+   108
   ],
   [
-   "click",
-   980,
-   453
+   "wait",
+   550
+  ],
+  [
+   "contains",
+   "Proxy and cache"
+  ],
+  [
+   "wait",
+   800
+  ],
+  [
+   "text",
+   "Maven"
   ]
  ]
 }
