@@ -1,18 +1,22 @@
 {
- "number": 5,
+ "number": 6,
  "steps": [
   [
-   "click",
+   "move",
    1303,
-   107
-  ],
-  [
-   "contains",
-   "Local Repository"
+   108
   ],
   [
    "wait",
-   800
+   400
+  ],
+  [
+   "contains",
+   "Upload and resolve"
+  ],
+  [
+   "wait",
+   700
   ],
   [
    "text",
@@ -20,7 +24,7 @@
   ],
   [
    "wait",
-   500
+   750
   ],
   [
    "repos"
