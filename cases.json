@@ -1,27 +1,40 @@
 {
- "number": 2,
+ "number": 3,
  "steps": [
   [
    "text",
-   "Get Started"
+   "Skip"
   ],
   [
    "wait",
    600
   ],
   [
-   "secret",
-   "ADMIN",
-   0
+   "text",
+   "Skip"
   ],
   [
-   "secret",
-   "ADMIN",
-   1
+   "wait",
+   650
   ],
   [
    "text",
-   "Next"
+   "Skip"
+  ],
+  [
+   "wait",
+   650
+  ],
+  [
+   "text",
+   "Finish"
+  ],
+  [
+   "wait",
+   1200
+  ],
+  [
+   "repos"
   ]
  ]
 }
