@@ -1,48 +1,34 @@
 {
- "number": 18,
+ "number": 19,
  "steps": [
   [
    "click",
-   1320,
-   873
+   377,
+   393
   ],
   [
-   "wait",
-   3000
-  ],
-  [
-   "pro",
-   "04",
-   "05"
-  ],
-  [
-   "open",
-   "/ui/admin/repositories"
-  ],
-  [
-   "wait",
-   3500
-  ],
-  [
-   "move",
-   1303,
-   108
-  ],
-  [
-   "wait",
-   550
-  ],
-  [
-   "contains",
-   "Proxy and cache"
-  ],
-  [
-   "wait",
-   800
+   "type",
+   "maven-central"
   ],
   [
    "text",
-   "Maven"
+   "Create Remote Repository"
+  ],
+  [
+   "wait",
+   2800
+  ],
+  [
+   "pro",
+   "06"
+  ],
+  [
+   "open",
+   "/ui/repos/tree/General/maven-central-cache/junit/junit/4.13.2/junit-4.13.2.jar"
+  ],
+  [
+   "wait",
+   4700
   ]
  ]
 }
