@@ -1,113 +1,15 @@
 {
- "number": 22,
+ "number": 23,
  "steps": [
   [
-   "click",
-   530,
-   525
-  ],
-  [
-   "wait",
-   650
-  ],
-  [
-   "text",
-   "Create Virtual Repository"
-  ],
-  [
-   "wait",
-   3300
-  ],
-  [
    "pro",
-   "07"
-  ],
-  [
-   "move",
-   1303,
-   108
-  ],
-  [
-   "wait",
-   550
-  ],
-  [
-   "contains",
-   "Upload and resolve"
-  ],
-  [
-   "wait",
-   700
-  ],
-  [
-   "text",
-   "Generic"
-  ],
-  [
-   "wait",
-   950
+   "08",
+   "09"
   ],
   [
    "click",
-   357,
-   395
-  ],
-  [
-   "type",
-   "myapp-dev-local"
-  ],
-  [
-   "text",
-   "Create Local Repository"
-  ],
-  [
-   "wait",
-   3300
-  ],
-  [
-   "move",
-   1303,
-   108
-  ],
-  [
-   "wait",
-   550
-  ],
-  [
-   "contains",
-   "Upload and resolve"
-  ],
-  [
-   "wait",
-   700
-  ],
-  [
-   "text",
-   "Generic"
-  ],
-  [
-   "wait",
-   950
-  ],
-  [
-   "click",
-   357,
-   395
-  ],
-  [
-   "type",
-   "myapp-prod-local"
-  ],
-  [
-   "text",
-   "Create Local Repository"
-  ],
-  [
-   "wait",
-   3300
-  ],
-  [
-   "repos"
+   583,
+   178
   ]
  ]
 }
